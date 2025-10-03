@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Serif Text", serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background: url(img/background.png);
+    background-size: cover;
+    padding: 0 8%;
+    position: relative;
+    background-position: center;
+}
+
+.logo {
+    width: 140px;
+    cursor: pointer;
+    padding: 40px 0;
+}
+
+.content {
+    top: 50%;
+    position: absolute;
+    color: white;
+    transform: translateY(-50%);
+  
+
+}
+.content h1 span{
+    color: rgb(252, 122, 47);
+}
+.content h1 {
+    font-size: 64px;
+    font-weight: 500;
+}
+.btn{
+    background: transparent;
+    border: 2px solid white;
+    outline: none;
+    padding: 12px 25px;
+    color: white;
+    display: flex;
+    text-align: center;
+    cursor: pointer;
+    margin-top: 30px;
+
+}
+.content img{
+    width: 15px;
+    margin-left: 10px;
+}
+.lanch-time{
+    display: flex;
+}
+.lanch-time div{
+    flex-basis: 100px;
+
+}
+.lanch-time div p{
+    font-size: 60px;
+    margin-bottom: -14%;
+
+}
+.rocket{
+    width: 250px;
+    right: 10%;
+    bottom: 0;
+    position: absolute;
+    animation: rocket 4s linear infinite;
+}
+@keyframes rocket {
+    0%{
+        bottom:0;
+        opacity: 0;
+    }
+    100%{
+        bottom: 105%;
+        opacity: 1;
+    }
+    
+}
+@media screen and (max-width: 750px) {
+   .content h1{
+   font-size: 30px;
+
+  }
+  .lanch-time div p{
+    font-size: 40px;
+    
+}
+}
